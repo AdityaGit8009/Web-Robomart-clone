@@ -2,6 +2,8 @@
 
 This is a clone of Robomart.com. It is a static electronics storefront with a catalog, product categories and a sample order-tracking form.
 
+[Open the live demo on Vercel](https://adityagit-robomart-storefront.vercel.app)
+
 ## Local preview
 
 From the repository root, run the following command, then open [localhost on port 8000](http://localhost:8000/).
